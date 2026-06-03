@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Test folders
+test_folder/
+
+# VS Code
+.vscode/
+
+# Build
+build/
+dist/
+
+# EXE
+*.exe
